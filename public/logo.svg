@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" width="280" height="80" fill="none">
+  <!-- Fond du logo -->
+  <rect width="280" height="80" rx="12" fill="#ffffff"/>
+
+  <!-- Cabosse de cacao (gauche) -->
+  <ellipse cx="35" cy="40" rx="12" ry="18" fill="#FF8200" opacity="0.9"/>
+  <path d="M35 22 C35 22, 33 30, 33 40 C33 50, 35 58, 35 58" stroke="#CC6600" stroke-width="1.2" fill="none"/>
+  <path d="M28 30 C30 32, 35 33, 40 30" stroke="#CC6600" stroke-width="0.8" fill="none"/>
+  <path d="M27 38 C30 40, 35 41, 42 38" stroke="#CC6600" stroke-width="0.8" fill="none"/>
+  <path d="M27 46 C30 48, 35 49, 42 46" stroke="#CC6600" stroke-width="0.8" fill="none"/>
+  <path d="M29 54 C31 55, 35 56, 40 54" stroke="#CC6600" stroke-width="0.8" fill="none"/>
+  <!-- Tige cacao -->
+  <path d="M35 22 C35 18, 37 16, 40 15" stroke="#009A44" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="41" cy="14" rx="4" ry="2.5" fill="#009A44" opacity="0.8"/>
+
+  <!-- Grains de café (droite du symbole) -->
+  <ellipse cx="58" cy="35" rx="5" ry="7" fill="#009A44" opacity="0.85" transform="rotate(-15 58 35)"/>
+  <path d="M55 29 C57 33, 57 37, 55 41" stroke="#006B2D" stroke-width="0.8" fill="none"/>
+  <ellipse cx="66" cy="42" rx="5" ry="7" fill="#009A44" opacity="0.75" transform="rotate(10 66 42)"/>
+  <path d="M63 36 C65 40, 65 44, 63 48" stroke="#006B2D" stroke-width="0.8" fill="none"/>
+
+  <!-- Feuilles décoratives -->
+  <path d="M48 55 C52 52, 56 54, 54 58 C52 62, 48 60, 48 55Z" fill="#009A44" opacity="0.6"/>
+  <path d="M24 60 C27 57, 31 58, 30 62 C28 65, 24 64, 24 60Z" fill="#009A44" opacity="0.5"/>
+
+  <!-- Texte GestAgri -->
+  <text x="82" y="38" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#009A44">Gest</text>
+  <text x="137" y="38" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#FF8200">A</text>
+  <text x="155" y="38" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#009A44">gri</text>
+
+  <!-- Sous-titre -->
+  <text x="82" y="56" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" letter-spacing="1.5">AGRI-FINANCE</text>
+
+  <!-- Barre tricolore en bas -->
+  <rect x="82" y="62" width="20" height="3" rx="1.5" fill="#FF8200"/>
+  <rect x="104" y="62" width="20" height="3" rx="1.5" fill="#FFFFFF" stroke="#e0e0e0" stroke-width="0.3"/>
+  <rect x="126" y="62" width="20" height="3" rx="1.5" fill="#009A44"/>
+</svg>
