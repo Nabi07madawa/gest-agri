@@ -29,4 +29,4 @@ RUN mkdir -p storage/framework/{sessions,views,cache} storage/logs bootstrap/cac
 
 EXPOSE 8000
 
-CMD sh -c "(php artisan migrate --force --seed || true) && cd public && php -S 0.0.0.0:${PORT:-8000} ../server.php"
+CMD sh -c "(php artisan migrate --force --seed || true) && php -S 0.0.0.0:${PORT:-8000} server.php"
