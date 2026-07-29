@@ -23,17 +23,10 @@ RUN composer install --no-dev --optimize-autoloader --no-scripts --no-interactio
 # Copy application
 COPY . .
 
-# Run post-install scripts
-RUN php artisan storage:link || true
-RUN php artisan filament:assets || true
-RUN php artisan config:cache || true
-RUN php artisan route:cache || true
-RUN php artisan view:cache || true
-
 # Create storage directories
 RUN mkdir -p storage/framework/{sessions,views,cache} storage/logs bootstrap/cache \
-    && chmod -R 775 storage bootstrap/cache
+    && chmod -R 777 storage bootstrap/cache
 
 EXPOSE 8000
 
-CMD sh -c "php artisan migrate --force --seed || true; php -S 0.0.0.0:${PORT:-8000} server.php"
+CMD sh -c "(php artisan migrate --force --seed || true) && cd public && php -S 0.0.0.0:${PORT:-8000} ../server.php"
